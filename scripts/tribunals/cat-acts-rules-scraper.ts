@@ -233,7 +233,7 @@ async function downloadPdf(
     }
 
     const resp = await fetch(url, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; VaquillBot/1.0)' },
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DocumentMonitor/1.0)' },
       redirect: 'follow',
     });
 

@@ -112,7 +112,7 @@ function fetchPost(url: string, body: string): Promise<{ status: number; data: s
         'Content-Type': 'application/x-www-form-urlencoded',
         'Content-Length': Buffer.byteLength(body),
         Referer: `${BASE_URL}/Delhi/services/judgment.php`,
-        'User-Agent': 'Mozilla/5.0 (compatible; VaquillLegalBot/1.0; +https://vaquill.com)',
+        'User-Agent': 'Mozilla/5.0 (compatible; DocumentMonitor/1.0)',
       },
       rejectUnauthorized: false,
     };
@@ -142,7 +142,7 @@ function downloadFile(url: string, dest: string): Promise<void> {
       path: urlObj.pathname,
       method: 'GET',
       headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; VaquillLegalBot/1.0; +https://vaquill.com)',
+        'User-Agent': 'Mozilla/5.0 (compatible; DocumentMonitor/1.0)',
       },
       rejectUnauthorized: false,
     };
