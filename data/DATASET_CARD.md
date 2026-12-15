@@ -12,7 +12,7 @@ extra_gated_fields:
   Full name: text
   Company or organization: text
   Intended use: text
-  I agree to the Open India Law Data License 1.0, including not using this dataset to provide a competing data product: checkbox
+  I agree to the Open India Law Data License, including not using this dataset to provide a competing data product: checkbox
 language:
   - en
 pretty_name: Open India Law
