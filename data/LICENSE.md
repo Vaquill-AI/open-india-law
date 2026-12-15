@@ -32,29 +32,60 @@ Section 52(1)(q)(ii) also attaches a condition to legislation: an Act is exempt 
 The section-level structure, hierarchy, stable identifiers, cross-references, amendment history and status classification this project adds are intended to satisfy that condition.
 A byte-for-byte copy of a bare Act, on its own, likely would not.
 
-## Our compilation: CC BY 4.0
+## Our compilation: Open India Law Data License 1.0
 
-The **compilation, structuring, normalization, hierarchy, stable identifiers, breadcrumbs, source-URL mapping, status classification and other metadata** that this project adds on top of the legal text are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+From **15 December 2026**, the **compilation, structuring, normalization, hierarchy, stable identifiers, breadcrumbs, source-URL mapping, status classification, embeddings and other metadata** that this project adds on top of the legal text (together, the **Data**) are licensed by Aralsura Solutions LLP (Vaquill AI) (the **licensor**) under the following terms.
+Material obtained before that date was released under CC BY 4.0; see [`LICENSE-HISTORY.md`](../LICENSE-HISTORY.md).
 
-You are free to:
+### 1. Acceptance
 
-- **Share** - copy and redistribute the material in any medium or format.
-- **Adapt** - remix, transform, and build upon the material for any purpose, including commercially.
+To get any licence under these terms, you must agree to them as both obligations and conditions of your licence.
+Downloading, copying or using the Data on or after 15 December 2026 is agreement to these terms.
 
-Under the following term:
+### 2. What you may do
 
-- **Attribution** - You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-  You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+The licensor grants you a worldwide, royalty-free, non-exclusive licence to use, copy and adapt the Data for any permitted purpose.
+Any purpose is a permitted purpose except providing a Competing Product.
+For example, you may use the Data for research, teaching and statistics, inside your own organization, to train or evaluate a model, and to build an application that shows individual provisions or judgments to its own users.
 
-Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
-Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+### 3. Competing Products
 
-### Suggested attribution
+A **Competing Product** is any product or service, paid or free, that makes the Data, a substantial part of it, or anything derived from a substantial part of it, available to others as data.
+That includes a data API, a bulk download or dataset, a data feed, a search or retrieval service offered to developers, an MCP server or other machine interface, and any product marketed as a substitute for a product the licensor or its affiliates provide.
+A product competes even when it is provided free of charge, through a different kind of interface, or for a different platform.
+
+### 4. Sharing
+
+You may share the Data, or parts of it, within your organization and with contractors working for you, under these terms.
+You may not publish or redistribute the Data, or a substantial part of it, to the public.
+Anyone who gets any part of the Data from you must also get these terms.
+
+### 5. Attribution
+
+You must credit the corpus and its sources in any reasonable manner, for example:
 
 > Structured Indian primary-law data from the Open India Law corpus by Vaquill AI
-> (https://github.com/Vaquill-AI/open-india-law), used under CC BY 4.0.
+> (https://github.com/Vaquill-AI/open-india-law), used under the Open India Law Data License 1.0.
 
-## Why not CC0
+You must also preserve acknowledgement of the originating publisher (see below).
+You may not suggest that the licensor endorses you or your use.
+
+### 6. The legal text itself
+
+These terms cover only the Data as defined above.
+They do not restrict anything you are entitled to do with the underlying legal text under section 52(1)(q) of the Copyright Act 1957, or any other right you have under law.
+
+### 7. Violations
+
+The first time you are notified in writing that you have violated these terms, your licence continues if you come into full compliance, and take practical steps to correct past violations, within 32 days of the notice.
+Otherwise your licence ends immediately.
+
+### 8. Other licences
+
+These terms do not stop the licensor from granting other licences.
+To use the Data in a data product, write to **contact@vaquill.ai**.
+
+## Why attribution is required
 
 Two reasons, and they are both binding rather than stylistic.
 
@@ -63,7 +94,7 @@ First, we cannot waive rights in the underlying text, because we do not hold the
 Second, our sources require attribution as a condition of reuse.
 The eCourts and eSCR copyright policy permits reproduction only where the source is "duly and prominently acknowledged."
 The NCLT and NCLAT copyright policies permit free reproduction "without requiring specific permission" but require that "the source must be prominently acknowledged."
-A CC0 dedication would purport to release downstream users from a condition our sources actually impose.
+Every licence we grant therefore keeps attribution as a condition.
 
 ## Attribution to the sources themselves
 
@@ -112,7 +143,7 @@ Always verify any provision or judgment against its official source before relyi
 
 ---
 
-SPDX-License-Identifier: CC-BY-4.0
+SPDX-License-Identifier: LicenseRef-Open-India-Law-Data-1.0
 
-Copyright (c) 2026 Vaquill AI - compilation and metadata only.
+Copyright (c) 2026 Aralsura Solutions LLP (Vaquill AI) - compilation and metadata only.
 The underlying legal text is a Government work under section 17(d) of the Copyright Act 1957, reproduced under section 52(1)(q).

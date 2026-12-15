@@ -109,7 +109,7 @@ def publish_r2(dist: Path, version: str, dry: bool) -> None:
 
     index = {
         "dataset": "open-india-law", "version": version,
-        "license_data": "CC-BY-4.0", "license_scripts": "Apache-2.0",
+        "license_data": "LicenseRef-Open-India-Law-Data-1.0", "license_scripts": "PolyForm-Shield-1.0.0",
         "underlying_text": "Government work under s.17(d), Copyright Act 1957; "
                            "reproduced under the s.52(1)(q) exception. No rights claimed.",
         "canonical": CANONICAL, "scrapers": SCRAPERS,

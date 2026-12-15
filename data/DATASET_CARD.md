@@ -1,5 +1,18 @@
 ---
-license: cc-by-4.0
+license: other
+license_name: open-india-law-data-license-1.0
+license_link: https://github.com/Vaquill-AI/open-india-law/blob/main/data/LICENSE.md
+extra_gated_prompt: >-
+  From 15 December 2026 this dataset is licensed under the Open India Law Data License 1.0
+  (https://github.com/Vaquill-AI/open-india-law/blob/main/data/LICENSE.md).
+  You may use it for research, inside your organization and to build applications, with attribution.
+  You may not use it to provide a competing data product (a data API, dataset, bulk download, data feed,
+  search service or MCP server), or republish it in bulk.
+extra_gated_fields:
+  Full name: text
+  Company or organization: text
+  Intended use: text
+  I agree to the Open India Law Data License 1.0, including not using this dataset to provide a competing data product: checkbox
 language:
   - en
 pretty_name: Open India Law
@@ -508,24 +521,27 @@ Text extraction is a separate step and its quality varies by forum.
 Output is an archive as of the run date - **always verify against the official source** before relying on it.
 This is **not legal advice**.
 
-## Licensing and commercial use
+## Licensing
 
 
 
-- **Scripts** - Apache-2.0 ([`LICENSE`](https://github.com/Vaquill-AI/open-india-law/blob/main/LICENSE)). Free, including commercial use.
-- **Data / compilation** - CC BY 4.0 ([`data/LICENSE.md`](https://github.com/Vaquill-AI/open-india-law/blob/main/data/LICENSE.md)). Free with attribution.
-- **The underlying legal text** - a Government work under s.17(d) of the Copyright Act 1957, reproducible under s.52(1)(q). We hold no rights in it and grant none; your right to use it comes from the statute.
+From 15 December 2026:
 
-**The dataset is free for everyone.** You never need to email us or ask permission to use it, including for commercial products, as long as you attribute it.
+- **Scripts** - PolyForm Shield 1.0.0 ([`LICENSE`](https://github.com/Vaquill-AI/open-india-law/blob/main/LICENSE)). Free to use, change and share, except to provide a product that competes with Vaquill AI.
+- **Data / compilation** - Open India Law Data License 1.0 ([`data/LICENSE.md`](https://github.com/Vaquill-AI/open-india-law/blob/main/data/LICENSE.md)). Free for research, internal use and building applications, with attribution. You may not use it to provide a competing data product (a data API, dataset, bulk download, data feed, search service or MCP server), or republish it in bulk.
+- **The underlying legal text** - a Government work under s.17(d) of the Copyright Act 1957, reproducible under s.52(1)(q). We hold no rights in it and grant none; your right to use it comes from the statute, and these terms do not limit it.
+
+Code and data obtained before 15 December 2026 were released under Apache-2.0 and CC BY 4.0; see [`LICENSE-HISTORY.md`](https://github.com/Vaquill-AI/open-india-law/blob/main/LICENSE-HISTORY.md).
+For a licence to use the code or data in a data product, email **contact@vaquill.ai**.
 
 Attribution is a **condition our sources impose**, not a preference of ours - the eCourts policy and those of the National Company Law Tribunal and the National Company Law Appellate Tribunal all require the source to be prominently acknowledged.
-That is why this corpus is CC BY rather than CC0.
+That is why every licence we grant keeps attribution as a condition.
 
 ## Want it built for you?
 
 
 
-The dataset is free and always will be. Separately, we build legal data pipelines under
+Separately from this dataset, we build legal data pipelines under
 contract: bulk extraction from scanned or non-machine-readable sources, OCR at scale,
 normalization into a schema you can query, and ongoing refresh.
 
